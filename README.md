@@ -1,16 +1,31 @@
-## Hi there 👋
+# Salam, ana Hiba Jmil 👋
 
-<!--
-**jmil-max/jmil-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en première année d'Infrastructure Digitale à la Cité des Métiers et des Compétences de Béni Mellal, passionnée par les réseaux informatiques et les systèmes.
 
-Here are some ideas to get you started:
+## À propos de moi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Technicien Spécialisé en Infrastructure Digitale — CMC Béni Mellal (depuis 2026)
+- 📍 Morocco
+- 🔭 Actuellement, j'apprends les réseaux informatiques et les systèmes
+- 🌱 Première année de formation générale — spécialisation l'année prochaine
+- 🎓 Baccalauréat en physique (2025)
+
+## Compétences en cours d'apprentissage
+
+- Réseaux informatiques
+- Cisco Packet Tracer
+- Adressage IP et Subnetting
+- VLAN, DHCP et DNS
+- Linux et Ubuntu
+- Microsoft Windows
+
+## Langues
+
+- Arabe : langue maternelle
+- Français : je le comprends et je peux le parler
+- Allemand : niveau A1
+
+## Contact
+
+- LinkedIn : https://www.linkedin.com/in/hiba-jmil-3819b9458/
+- Email : jmilhiba471@gmail.com
